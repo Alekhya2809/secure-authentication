@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Dashboard</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+
+    <div class="container">
+
+        <h1>Welcome {{ name }}</h1>
+
+        <p>You Logged In Successfully 🎉</p>
+
+        <a href="/logout">
+            <button class="logout-btn">
+                Logout
+            </button>
+        </a>
+
+    </div>
+
+</body>
+</html>
